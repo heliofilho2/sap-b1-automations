@@ -1,0 +1,5 @@
+entry;line;memo
+101;;Invoice 4501 - freight
+101;0;Freight, December
+102;1;Bank fee, December
+999;;This entry does not exist
